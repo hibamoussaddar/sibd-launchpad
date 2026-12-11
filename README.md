@@ -1,2 +1,7 @@
-# sibd-launchpad
-Système d'information du programme d'incubation LaunchPad (cas fictif) : base PostgreSQL/Supabase, application Streamlit et tableau de bord de pilotage. Projet SI&amp;BD 2026-2027, ENSIAS BI&amp;A.
+Les membres de l'équipe 2A BI&A:
+-Hiba Moussaddar
+-Najate Nassiri
+-Soumaya Taghassine
+-Ikram Thajit
+
+
