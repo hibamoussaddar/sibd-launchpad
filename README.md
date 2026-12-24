@@ -10,11 +10,11 @@
 |Soumaya Taghassine |                    | https://github.com/SoumTagh           |
 |Ikram Thajit       |                    | https://github.com/Ikram-th01         |
 
-Variante : V__ - secteur : ____
+Variante : V_01 - secteur : ____
 
 ## Présentation
 
-En quelques lignes : ce que fait le système, pour quels acteurs.
+LaunchPad est un système d'information qui gère tout le cycle d'une édition du programme d'incubation de startups étudiantes : candidature, présélection, hackathon, incubation, Demo Day et financements. Il applique automatiquement les règles de gestion et alimente un tableau de bord de pilotage. Il sert les candidats et chefs d'équipe, les évaluateurs et le jury, les mentors, la coordination, les partenariats et la direction.
 
 ## Liens
 
