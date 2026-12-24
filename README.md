@@ -10,7 +10,7 @@
 |Soumaya Taghassine |                    | https://github.com/SoumTagh           |
 |Ikram Thajit       |                    | https://github.com/Ikram-th01         |
 
-Variante : V_01 - secteur : ____
+Variante : V01 - secteur : IA
 
 ## Présentation
 
