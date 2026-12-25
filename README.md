@@ -5,7 +5,7 @@
 ## Équipe
 
 | Membre            | Rôle dans l'équipe | Compte GitHub                         |
-|---|---|---|---|
+|---|---|---|
 |Hiba Moussaddar    |--------------------| https://github.com/hibamoussaddar     |
 |Najate Nassiri     |--------------------| https://github.com/najattaalim207-spec|
 |Soumaya Taghassine |--------------------| https://github.com/SoumTagh           |
