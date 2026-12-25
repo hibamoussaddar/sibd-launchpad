@@ -1,0 +1,47 @@
+INVESTISSEUR: id_investisseur, nom_investisseur, type_investisseur
+ACCORDER, 0N INVESTISSEUR, 11 FINANCEMENT
+FINANCEMENT: id_financement, type_financement, montant, date_signature
+BENEFICIER, 11 FINANCEMENT, 0N INCUBATION
+INCUBATION: id_incubation, nom_startup, date_offre, date_acceptation, date_convention, avis_mentor, date_avis, recommandation
+CONCERNER, 11 SEANCE, 0N INCUBATION
+SEANCE: id_seance, date_seance, duree_h, sujet
+
+:
+:
+MENTOR: id_mentor, nom_mentor, entreprise_mentor, expertise
+SUIVRE, 0N MENTOR, 01 INCUBATION
+OBTENIR, 01 EQUIPE, 11 INCUBATION
+REMETTRE, 0N INCUBATION, 0N JALON: date_remise, date_validation
+JALON: num_jalon, libelle_jalon, echeance
+
+:
+PRIX: code_prix, libelle_prix, montant_prix
+REMPORTER, 0N PRIX, 0N EQUIPE
+:
+EQUIPE: code_equipe, nom_equipe, secteur, titre_projet, rang_attente, heure_rendu, note_jury
+ATTEINDRE, 0N STATUT, 1N EQUIPE: date_statut
+STATUT: code_statut, libelle_statut
+
+:
+EVALUATEUR: id_evaluateur, nom_evaluateur, organisation
+:
+EVALUER, 0N EVALUATEUR, 0N EQUIPE: ordre, date_evaluation, note_c1, note_c2, note_c3, note_c4, note_c5
+:
+PARTICIPER, 11 EQUIPE, 1N EDITION
+EDITION: annee, theme, appel_debut, appel_fin, limite_rendu, debut_incubation, fin_incubation, demo_day, nb_invitees
+
+:
+RATTACHER, 01 EVALUATEUR, 0N ECOLE
+ECOLE: code_ecole, nom_ecole, ville
+:
+COMPOSER, 1N EQUIPE, 11 CANDIDATURE
+:
+:
+
+:
+:
+FREQUENTER, 11 CANDIDAT, 0N ECOLE
+CANDIDAT: id_candidat, nom, prenom, genre, date_naissance, email, telephone
+DEPOSER, 0N CANDIDAT, 11 CANDIDATURE
+CANDIDATURE: id_candidature, date_inscription, niveau, profil, est_chef, heure_checkin
+:
