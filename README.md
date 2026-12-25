@@ -5,6 +5,7 @@
 ## Équipe
 
 | Membre            | Rôle dans l'équipe | Compte GitHub                         |
+|---|---|---|---|
 |Hiba Moussaddar    |--------------------| https://github.com/hibamoussaddar     |
 |Najate Nassiri     |--------------------| https://github.com/najattaalim207-spec|
 |Soumaya Taghassine |--------------------| https://github.com/SoumTagh           |
@@ -32,5 +33,5 @@ LaunchPad est un système d'information qui gère tout le cycle d'une édition d
 
 | Outil | Pour quoi faire | Parties du rendu concernées | Vérification faite par l'équipe |
 |---|---|---|---|
-| | | 3|
+| | | |
 
